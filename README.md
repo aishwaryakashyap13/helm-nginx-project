@@ -1,9 +1,10 @@
+cat > README.md << 'EOF'
 # Helm NGINX Deployment Project
 
 ## Project Overview
 This project demonstrates deployment of an NGINX application on Kubernetes using Helm Charts.
 
-The application was deployed on an AWS EC2 instance using:
+The application was deployed on AWS EC2 using:
 - Docker
 - Minikube
 - Kubernetes
@@ -24,12 +25,12 @@ The application was deployed on an AWS EC2 instance using:
 
 ## Project Architecture
 
-User Browser
-↓
-EC2 Public IP
-↓
-Kubernetes Service (NodePort)
-↓
+User Browser  
+↓  
+EC2 Public IP  
+↓  
+Kubernetes Service (NodePort)  
+↓  
 NGINX Pod
 
 ---
