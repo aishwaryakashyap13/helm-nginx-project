@@ -1,4 +1,4 @@
-cat > README.md << 'EOF'
+
 # Helm NGINX Deployment Project
 
 ## Project Overview
